@@ -1,0 +1,6 @@
+C:\Users\almas\Desktop\New folder\function-swap\function-swap\bin\Debug\function-swap.exe.config
+C:\Users\almas\Desktop\New folder\function-swap\function-swap\bin\Debug\function-swap.exe
+C:\Users\almas\Desktop\New folder\function-swap\function-swap\bin\Debug\function-swap.pdb
+C:\Users\almas\Desktop\New folder\function-swap\function-swap\obj\Debug\function-swap.csprojResolveAssemblyReference.cache
+C:\Users\almas\Desktop\New folder\function-swap\function-swap\obj\Debug\function-swap.exe
+C:\Users\almas\Desktop\New folder\function-swap\function-swap\obj\Debug\function-swap.pdb
